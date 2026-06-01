@@ -1,0 +1,38 @@
+[
+  {
+    "control_id": "RC-001",
+    "clause_ref": "Clause 3.1(a)",
+    "category": "investment_scope",
+    "rule": "Investments must remain within the approved asset classes defined by the governing document.",
+    "threshold": {
+      "allowed_asset_classes": ["cash", "bond", "public_fund"]
+    },
+    "severity": "high",
+    "system_field": "investment_scope.allowed_asset_classes",
+    "evidence": "The clause defines the permitted investment scope and excludes assets outside the listed categories."
+  },
+  {
+    "control_id": "RC-002",
+    "clause_ref": "Clause 4.2(b)",
+    "category": "concentration",
+    "rule": "Single issuer exposure must not exceed the configured portfolio percentage.",
+    "threshold": {
+      "max_single_issuer_pct": 10
+    },
+    "severity": "critical",
+    "system_field": "concentration.single_issuer.max_pct",
+    "evidence": "The clause sets a concentration cap for exposure to one issuer."
+  },
+  {
+    "control_id": "RC-003",
+    "clause_ref": "Clause 5.3",
+    "category": "liquidity",
+    "rule": "The portfolio must maintain a minimum level of liquid assets.",
+    "threshold": {
+      "min_liquid_assets_pct": 5
+    },
+    "severity": "medium",
+    "system_field": "liquidity.minimum_buffer_pct",
+    "evidence": "The clause requires a liquidity buffer to support redemption and settlement needs."
+  }
+]

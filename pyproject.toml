@@ -1,0 +1,18 @@
+[project]
+name = "risk-control-clause-mapper"
+version = "0.1.0"
+description = "Map anonymized investment restriction clauses to structured risk-control checklist items."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Risk Control Clause Mapper contributors" }
+]
+keywords = ["risk-control", "compliance", "contract-review", "investment-restrictions"]
+
+[project.scripts]
+riskmapper = "riskmapper.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

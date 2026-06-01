@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Risk control clause mapping",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "control_id",
+      "clause_ref",
+      "category",
+      "rule",
+      "threshold",
+      "severity",
+      "system_field",
+      "evidence"
+    ],
+    "properties": {
+      "control_id": { "type": "string" },
+      "clause_ref": { "type": "string" },
+      "category": {
+        "type": "string",
+        "enum": [
+          "investment_scope",
+          "concentration",
+          "leverage",
+          "liquidity",
+          "counterparty",
+          "other"
+        ]
+      },
+      "rule": { "type": "string" },
+      "threshold": {
+        "type": ["object", "null"],
+        "additionalProperties": true
+      },
+      "severity": {
+        "type": "string",
+        "enum": ["low", "medium", "high", "critical"]
+      },
+      "system_field": { "type": "string" },
+      "evidence": { "type": "string" }
+    },
+    "additionalProperties": false
+  }
+}
